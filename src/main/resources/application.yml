@@ -1,0 +1,6 @@
+openai:
+  api:
+    uri: "https://api.openai.com"
+    token: <access token>
+    assistants:
+      quizzlet: "<Assistant_id>"
